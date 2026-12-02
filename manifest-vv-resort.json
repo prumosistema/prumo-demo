@@ -1,0 +1,24 @@
+{
+ "id": "vv-resort",
+ "name": "Manutenção Vale Verde Resort",
+ "short_name": "Resort",
+ "start_url": "vv-resort.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0E1116",
+ "theme_color": "#0E1116",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icon-vv-resort-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-vv-resort-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

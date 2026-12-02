@@ -1,0 +1,24 @@
+{
+ "id": "vv-express",
+ "name": "Manutenção Vale Verde Express",
+ "short_name": "Express",
+ "start_url": "vv-express.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0E1116",
+ "theme_color": "#0E1116",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icon-vv-express-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-vv-express-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
