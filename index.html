@@ -1,3 +1,4 @@
+<script>/* Prumo: entrada do suporte pelo Console (link valido por poucas horas) */(function(){try{var m=/(?:^#|&)suporte=([0-9a-f]{64})(?=&|$)/.exec(location.hash);if(!m)return;var h=new URLSearchParams(location.search).get('hotel');if(h){localStorage.setItem('r2_'+h+'_sessao',m[1]);localStorage.removeItem('r2_'+h+'_sessao_info');}else{localStorage.setItem('r2_portal_sessao',JSON.stringify({login:'suporte-prumo',nome:'Suporte Prumo',token:m[1],expira:Date.now()+8*36e5}));}var r=location.hash.replace(m[0],m[0].charAt(0)==='#'?'#':'');history.replaceState(null,'',location.pathname+location.search+(r==='#'?'':r));}catch(x){}})();</script>
 
 
 
