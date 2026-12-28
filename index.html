@@ -7716,7 +7716,7 @@ async function r2pRmSalvar(){
 async function r2pRmTeste(){
   try{
     var r=await r2pRpc('r2_relatorio_teste',{});
-    R2P.lk.rmMsg=r&&r.ok?'<span style="color:#1B7A4E">Pedido feito. O e-mail chega em até 2 minutos em '+r2pEsc(r.email)+'.</span>':'<span style="color:#c0392b">'+r2pEsc(({sem_email:'Sua conta não tem e-mail. Cadastre em Minha conta.',aguarde:'Aguarde 5 minutos entre um teste e outro.',sem_permissao:'Sua sessão expirou. Entre de novo.'})[r&&r.erro]||'Não foi possível pedir o teste.')+'</span>';
+    R2P.lk.rmMsg=r&&r.ok?'<span style="color:#1B7A4E">Pedido feito. O e-mail chega em até 5 minutos em '+r2pEsc(r.email)+'.</span>':'<span style="color:#c0392b">'+r2pEsc(({sem_email:'Sua conta não tem e-mail. Cadastre em Minha conta.',aguarde:'Aguarde 5 minutos entre um teste e outro.',sem_permissao:'Sua sessão expirou. Entre de novo.'})[r&&r.erro]||'Não foi possível pedir o teste.')+'</span>';
   }catch(e){ R2P.lk.rmMsg='<span style="color:#c0392b">Erro: '+r2pEsc(e.message)+'</span>'; }
   r2pLkCarregar();
 }
